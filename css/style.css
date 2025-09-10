@@ -4,14 +4,14 @@
     box-sizing: border-box;
 }
 .body {
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 /* header section */
 .top-nav {
     display: flex;
     justify-content: space-between;
     align-items:center;
-    padding: 25px 60px;
+    padding: 2px 60px;
 }
 .right-nav {
     display: flex;
@@ -22,6 +22,7 @@
 }
 .right-nav a {
     text-decoration: none;
+    color: inherit;
 }
 .right-nav a:hover {
     color: #FA4a0c;
@@ -164,4 +165,7 @@ header {
     align-items: center;
     margin: 32px 64px;
     padding-bottom: 24px;
+}
+.footer img {
+    padding: 10px;
 }
